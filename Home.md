@@ -4,13 +4,17 @@
 
 The Moes HY368 thermostatic radiator valve is a Zigbee enabled device distributed by Moes.
 
-This device normally requires batteries with a nominal voltage of 1.5 volts - dry or alkaline chemistry single use cells.
+This device normally requires batteries with a nominal voltage of 1.5 volts - dry or alkaline chemistry single use cells. The batteries would typically last for a few months given the nominal consumption of 90ma (time varies depending on use).
+
+It would be nice to use rechargable batteries with these devices, a greener and potentially cheaper solution than sending dry cells to recycling/landfill.
+
+However there is an inconvenient problem with using normal rechargable cells (NiMH chemistry).
 
 ## Problem
 
-There is a low battery alert which is triggered by voltage drops below this.
+There is a low battery alert which is triggered by voltage drops below 1.5v
 
-NiMH batteries with a nominal voltage of 1.2v typically have an actual voltage of 1.5v after a full recharge. This quickly drops to close to 1.2v causing low battery alerts - NiMH cells usually start emitting low battery messages within days of use. 
+NiMH batteries with a nominal voltage of 1.2v typically have an actual voltage of 1.5v after a full recharge. This quickly drops to close to 1.2v causing low battery alerts - due to this the device usually starts emitting low battery messages within a matter of a few days. 
 
 Quite often this is shown by receiving multiple low battery alerts as there is an intermittent voltage drop during operation [of the motor].
 
